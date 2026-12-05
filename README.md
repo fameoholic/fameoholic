@@ -16,7 +16,7 @@ Fameoholic puts every account in one place and changes the unit of work. Instead
 
 **One set of controls.** Whole account, selected posts, or a single post, with budget and pace changeable mid-campaign.
 
-Built for creators, influencers, celebrities, and the agencies and managers around them.
+Built for creators, influencers, celebrities, and the agencies and managers around them, working with clients worldwide across every major platform.
 
 ## Status
 
@@ -38,4 +38,4 @@ Product repositories are private. Work happens in a development repo and is prom
 
 General enquiries go to team@fameoholic.in and support to support@fameoholic.in. Both are read by a person.
 
-Made in India.
+Made with ❤️
