@@ -1,5 +1,3 @@
-![Fameoholic](https://fameoholic.in/logo-horizontal-color.svg#gh-light-mode-only)![Fameoholic](https://fameoholic.in/logo-horizontal-white.svg#gh-dark-mode-only)
-
 **One platform to manage and market every social account.**
 Set a target. The platform works toward it.
 
